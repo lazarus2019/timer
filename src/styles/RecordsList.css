@@ -1,0 +1,98 @@
+.records-list {
+  width: 100%;
+  max-width: 600px;
+  margin: 2rem auto;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+.records-list__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.records-list__header h3 {
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+.records-list__empty {
+  padding: 2rem;
+  text-align: center;
+  color: #999;
+  font-size: 1rem;
+}
+
+.records-list__items {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.record-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid #eee;
+  gap: 1rem;
+}
+
+.record-item:last-child {
+  border-bottom: none;
+}
+
+.record-item__info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  flex: 1;
+}
+
+.record-item__number {
+  font-weight: 600;
+  color: #333;
+  font-size: 0.95rem;
+}
+
+.record-item__duration {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #667eea;
+  font-family: 'Courier New', monospace;
+}
+
+.record-item__meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  flex: 0.5;
+}
+
+.record-item__timestamp {
+  font-size: 0.75rem;
+  color: #999;
+}
+
+@media (max-width: 768px) {
+  .records-list {
+    margin: 1rem auto;
+  }
+
+  .record-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .record-item__meta {
+    width: 100%;
+  }
+}
